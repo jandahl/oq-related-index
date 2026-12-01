@@ -32796,6 +32796,18 @@
       "related": []
     },
     {
+      "id": "lex_266445",
+      "headword": "Qanorooq",
+      "word_class": "prop",
+      "gloss_en": [],
+      "gloss_da": [],
+      "semantic_classes": [
+        "sem-w"
+      ],
+      "domain": null,
+      "related": []
+    },
+    {
       "id": "lex_25496",
       "headword": "qanortoq",
       "word_class": "part",
@@ -111880,7 +111892,9 @@
       "headword": "qulisimalerpoq",
       "word_class": "v",
       "gloss_en": [],
-      "gloss_da": [],
+      "gloss_da": [
+        "blive overskyet"
+      ],
       "semantic_classes": [],
       "domain": null,
       "related": []

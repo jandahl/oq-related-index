@@ -1603,7 +1603,20 @@
         "V.30.3.1"
       ],
       "domain": null,
-      "related": []
+      "related": [
+        {
+          "id": "lex_34422",
+          "score": 6.412537158749661,
+          "reasons": [
+            "same semantic class",
+            "same word class",
+            "shared gloss",
+            "reciprocal relatedness"
+          ],
+          "headword": "isiginnaarpoq",
+          "shard": "i"
+        }
+      ]
     },
     {
       "id": "lex_237862",

@@ -1,8 +1,8 @@
 {
   "schema": "oq-related-index-shards/0.1",
   "schema_url": "https://jandahl.github.io/oq-related-index/schema/oq-related-index-shards-0.1.schema.json",
-  "generated_at": "2026-11-01T03:23:56.150Z",
-  "record_count": 86910,
+  "generated_at": "2026-12-01T03:31:39.790Z",
+  "record_count": 86912,
   "shards": {
     "1": {
       "url": "records/1.json",
@@ -122,11 +122,11 @@
     },
     "p": {
       "url": "records/p.json",
-      "records": 7603
+      "records": 7604
     },
     "q": {
       "url": "records/q.json",
-      "records": 6777
+      "records": 6778
     },
     "r": {
       "url": "records/r.json",

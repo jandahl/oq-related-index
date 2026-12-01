@@ -178903,13 +178903,31 @@
       "id": "lex_19452",
       "headword": "nuisserpoq",
       "word_class": "v",
-      "gloss_en": [],
-      "gloss_da": [],
+      "gloss_en": [
+        "become overcast",
+        "become cloudy"
+      ],
+      "gloss_da": [
+        "blive overskyet"
+      ],
       "semantic_classes": [
         "V.57"
       ],
       "domain": null,
-      "related": []
+      "related": [
+        {
+          "id": "lex_2853",
+          "score": 7.178071905112638,
+          "reasons": [
+            "same semantic class",
+            "same word class",
+            "shared gloss",
+            "reciprocal relatedness"
+          ],
+          "headword": "allarneeruppoq",
+          "shard": "a"
+        }
+      ]
     },
     {
       "id": "lex_19417",

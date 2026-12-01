@@ -59018,7 +59018,20 @@
         "activity"
       ],
       "domain": null,
-      "related": []
+      "related": [
+        {
+          "id": "lex_266437",
+          "score": 6.915037499278844,
+          "reasons": [
+            "same semantic class",
+            "same word class",
+            "shared gloss",
+            "reciprocal relatedness"
+          ],
+          "headword": "piiaaneq",
+          "shard": "p"
+        }
+      ]
     },
     {
       "id": "lex_170118",
@@ -173764,7 +173777,20 @@
         "V.57"
       ],
       "domain": null,
-      "related": []
+      "related": [
+        {
+          "id": "lex_19452",
+          "score": 7.178071905112638,
+          "reasons": [
+            "same semantic class",
+            "same word class",
+            "shared gloss",
+            "reciprocal relatedness"
+          ],
+          "headword": "nuisserpoq",
+          "shard": "n"
+        }
+      ]
     },
     {
       "id": "lex_2854",

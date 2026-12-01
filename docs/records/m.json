@@ -35105,18 +35105,6 @@
       "domain": null,
       "related": [
         {
-          "id": "lex_34318",
-          "score": 6.5,
-          "reasons": [
-            "same semantic class",
-            "same word class",
-            "shared gloss",
-            "reciprocal relatedness"
-          ],
-          "headword": "ingeniøri",
-          "shard": "i"
-        },
-        {
           "id": "lex_6235",
           "score": 6.5,
           "reasons": [
