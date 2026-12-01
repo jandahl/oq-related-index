@@ -13,7 +13,7 @@
       "semanticClassBase": 6,
       "semanticClassFloor": 0.5
     },
-    "generated_at": "2026-11-01T03:23:56.151Z",
+    "generated_at": "2026-12-01T03:31:39.791Z",
     "attribution": "Oqaasileriffik / Greenland Language Secretariat",
     "license": "GPL-3.0-or-later",
     "sources": {
@@ -21,8 +21,8 @@
       "semantic_classes": "https://jandahl.github.io/Oqaasileriffik-katersat/semantic_classes.json"
     },
     "source_checksums": {
-      "lexicon": "ae6ad46b2e5cd78ae7a2d6076e1ecd653da06a0d4dbed0911a3ba36b489c67b0",
-      "semantic_classes": "e440801903d580296bdc8cbab62a8a8aaad3ab5013748227589491b3bb9d5894"
+      "lexicon": "7d3fb5defadac302dad8958effd4fcb263e3f6832e2cf4c89dfdf1d8703a736f",
+      "semantic_classes": "47101c54ac5c394edbf66b4726e0ebe0c0ac99bc9bbaef724ad3c8e3b9f8a8c2"
     }
   },
   "records": [
@@ -64019,7 +64019,20 @@
         "activity"
       ],
       "domain": null,
-      "related": []
+      "related": [
+        {
+          "id": "lex_266437",
+          "score": 6.915037499278844,
+          "reasons": [
+            "same semantic class",
+            "same word class",
+            "shared gloss",
+            "reciprocal relatedness"
+          ],
+          "headword": "piiaaneq",
+          "shard": "p"
+        }
+      ]
     },
     {
       "id": "lex_170118",
@@ -179197,7 +179210,20 @@
         "V.57"
       ],
       "domain": null,
-      "related": []
+      "related": [
+        {
+          "id": "lex_19452",
+          "score": 7.178071905112638,
+          "reasons": [
+            "same semantic class",
+            "same word class",
+            "shared gloss",
+            "reciprocal relatedness"
+          ],
+          "headword": "nuisserpoq",
+          "shard": "n"
+        }
+      ]
     },
     {
       "id": "lex_2854",
@@ -431805,7 +431831,20 @@
         "V.30.3.1"
       ],
       "domain": null,
-      "related": []
+      "related": [
+        {
+          "id": "lex_34422",
+          "score": 6.412537158749661,
+          "reasons": [
+            "same semantic class",
+            "same word class",
+            "shared gloss",
+            "reciprocal relatedness"
+          ],
+          "headword": "isiginnaarpoq",
+          "shard": "i"
+        }
+      ]
     },
     {
       "id": "lex_237862",
@@ -560676,18 +560715,6 @@
       "domain": null,
       "related": [
         {
-          "id": "lex_13789",
-          "score": 6.5,
-          "reasons": [
-            "same semantic class",
-            "same word class",
-            "shared gloss",
-            "reciprocal relatedness"
-          ],
-          "headword": "maskinisti",
-          "shard": "m"
-        },
-        {
           "id": "lex_152426",
           "score": 6.5,
           "reasons": [
@@ -560733,8 +560760,12 @@
       "id": "lex_266434",
       "headword": "ingeniøriuneq",
       "word_class": "t",
-      "gloss_en": [],
-      "gloss_da": [],
+      "gloss_en": [
+        "head engineer"
+      ],
+      "gloss_da": [
+        "overingeniør"
+      ],
       "semantic_classes": [
         "Hprof"
       ],
@@ -619839,18 +619870,6 @@
       "domain": null,
       "related": [
         {
-          "id": "lex_176779",
-          "score": 6.5,
-          "reasons": [
-            "same semantic class",
-            "same word class",
-            "shared gloss",
-            "reciprocal relatedness"
-          ],
-          "headword": "isiginnaartoq",
-          "shard": "i"
-        },
-        {
           "id": "lex_177835",
           "score": 6.5,
           "reasons": [
@@ -619942,16 +619961,32 @@
       "headword": "isiginnaarpoq",
       "word_class": "v",
       "gloss_en": [
-        "watch"
+        "watch",
+        "be a spectator"
       ],
       "gloss_da": [
-        "se"
+        "se",
+        "være tilskuer",
+        "se til"
       ],
       "semantic_classes": [
         "V.30.3.1"
       ],
       "domain": null,
-      "related": []
+      "related": [
+        {
+          "id": "lex_7263",
+          "score": 6.412537158749661,
+          "reasons": [
+            "same semantic class",
+            "same word class",
+            "shared gloss",
+            "reciprocal relatedness"
+          ],
+          "headword": "filmerpoq",
+          "shard": "f"
+        }
+      ]
     },
     {
       "id": "lex_176652",
@@ -620712,20 +620747,7 @@
         "H"
       ],
       "domain": null,
-      "related": [
-        {
-          "id": "lex_176756",
-          "score": 6.5,
-          "reasons": [
-            "same semantic class",
-            "same word class",
-            "shared gloss",
-            "reciprocal relatedness"
-          ],
-          "headword": "isiginnaariaq",
-          "shard": "i"
-        }
-      ]
+      "related": []
     },
     {
       "id": "lex_261115",
@@ -839241,18 +839263,6 @@
       ],
       "domain": null,
       "related": [
-        {
-          "id": "lex_34318",
-          "score": 6.5,
-          "reasons": [
-            "same semantic class",
-            "same word class",
-            "shared gloss",
-            "reciprocal relatedness"
-          ],
-          "headword": "ingeniøri",
-          "shard": "i"
-        },
         {
           "id": "lex_6235",
           "score": 6.5,
@@ -1067769,13 +1067779,31 @@
       "id": "lex_19452",
       "headword": "nuisserpoq",
       "word_class": "v",
-      "gloss_en": [],
-      "gloss_da": [],
+      "gloss_en": [
+        "become overcast",
+        "become cloudy"
+      ],
+      "gloss_da": [
+        "blive overskyet"
+      ],
       "semantic_classes": [
         "V.57"
       ],
       "domain": null,
-      "related": []
+      "related": [
+        {
+          "id": "lex_2853",
+          "score": 7.178071905112638,
+          "reasons": [
+            "same semantic class",
+            "same word class",
+            "shared gloss",
+            "reciprocal relatedness"
+          ],
+          "headword": "allarneeruppoq",
+          "shard": "a"
+        }
+      ]
     },
     {
       "id": "lex_19417",
@@ -1208133,6 +1208161,41 @@
       "related": []
     },
     {
+      "id": "lex_266437",
+      "headword": "piiaaneq",
+      "word_class": "t",
+      "gloss_en": [
+        "mining"
+      ],
+      "gloss_da": [
+        "minedrift"
+      ],
+      "semantic_classes": [
+        "activity"
+      ],
+      "domain": {
+        "id": "dom_120",
+        "code": "10.0.0",
+        "english": "RÅSTOF RAW MATERIALS INDUSTRY",
+        "danish": "RÅSTOF RÅSTOFINDUSTRI",
+        "kalaallisut": "RÅSTOF AATSITASSALERINEQ IKUMMATISSALERINERLU"
+      },
+      "related": [
+        {
+          "id": "lex_32981",
+          "score": 6.915037499278844,
+          "reasons": [
+            "same semantic class",
+            "same word class",
+            "shared gloss",
+            "reciprocal relatedness"
+          ],
+          "headword": "aatsitassarsiorneq",
+          "shard": "a"
+        }
+      ]
+    },
+    {
       "id": "lex_161149",
       "headword": "piiaanissami puilasuliaq",
       "word_class": "t",
@@ -1333126,6 +1333189,18 @@
       "related": []
     },
     {
+      "id": "lex_266445",
+      "headword": "Qanorooq",
+      "word_class": "prop",
+      "gloss_en": [],
+      "gloss_da": [],
+      "semantic_classes": [
+        "sem-w"
+      ],
+      "domain": null,
+      "related": []
+    },
+    {
       "id": "lex_25496",
       "headword": "qanortoq",
       "word_class": "part",
@@ -1412210,7 +1412285,9 @@
       "headword": "qulisimalerpoq",
       "word_class": "v",
       "gloss_en": [],
-      "gloss_da": [],
+      "gloss_da": [
+        "blive overskyet"
+      ],
       "semantic_classes": [],
       "domain": null,
       "related": []
@@ -1763217,7 +1763294,9 @@
       "headword": "umitsippoq",
       "word_class": "v",
       "gloss_en": [],
-      "gloss_da": [],
+      "gloss_da": [
+        "blive overskyet"
+      ],
       "semantic_classes": [],
       "domain": null,
       "related": []
@@ -1830025,6 +1830104,7 @@
       "lex_266361",
       "lex_266364",
       "lex_266397",
+      "lex_266437",
       "lex_26895",
       "lex_27569",
       "lex_2805",
@@ -1832991,6 +1833071,7 @@
       "lex_187039",
       "lex_189350",
       "lex_25137",
+      "lex_266445",
       "lex_29066",
       "lex_31512",
       "lex_3194",
@@ -1871496,6 +1871577,7 @@
       "lex_266424",
       "lex_266426",
       "lex_266432",
+      "lex_266437",
       "lex_32477",
       "lex_32539",
       "lex_35492",
@@ -1881906,6 +1881988,7 @@
       "lex_3314",
       "lex_33227",
       "lex_34277",
+      "lex_34422",
       "lex_3483",
       "lex_34862",
       "lex_34963",
@@ -1882336,6 +1882419,7 @@
       "lex_20906",
       "lex_214651",
       "lex_233385",
+      "lex_266434",
       "lex_27276",
       "lex_29258",
       "lex_29696",
@@ -1886949,6 +1887033,7 @@
       "lex_344",
       "lex_34403",
       "lex_34421",
+      "lex_34422",
       "lex_34430",
       "lex_34436",
       "lex_34448",
@@ -1892112,6 +1892197,7 @@
       "lex_34103",
       "lex_34235",
       "lex_34236",
+      "lex_34422",
       "lex_34429",
       "lex_34505",
       "lex_3483",
@@ -1899984,6 +1900070,7 @@
       "lex_34230",
       "lex_34235",
       "lex_34421",
+      "lex_34422",
       "lex_34441",
       "lex_34447",
       "lex_34448",
@@ -1903999,6 +1904086,9 @@
       "lex_187069",
       "lex_190824",
       "lex_191081",
+      "lex_19452",
+      "lex_19453",
+      "lex_19454",
       "lex_19502",
       "lex_19618",
       "lex_19630",
@@ -1914361,6 +1914451,7 @@
     ],
     "mining": [
       "lex_153818",
+      "lex_266437",
       "lex_32980",
       "lex_32981"
     ],
@@ -1914405,6 +1914496,7 @@
     ],
     "minedrift": [
       "lex_188901",
+      "lex_266437",
       "lex_32981"
     ],
     "råstofsektor": [
@@ -1919249,6 +1919341,7 @@
       "lex_163797",
       "lex_176872",
       "lex_191081",
+      "lex_19452",
       "lex_19502",
       "lex_205334",
       "lex_206024",
@@ -1935957,10 +1936050,14 @@
       "lex_220458"
     ],
     "overcast": [
+      "lex_19452",
       "lex_2853"
     ],
     "overskyet": [
       "lex_19410",
+      "lex_19452",
+      "lex_19453",
+      "lex_19454",
       "lex_2853"
     ],
     "sky": [
@@ -1987836,6 +1987933,7 @@
     ],
     "engineer": [
       "lex_13789",
+      "lex_266434",
       "lex_34318"
     ],
     "ingeniør": [
@@ -1987847,6 +1987945,9 @@
     ],
     "ingeniørfirma": [
       "lex_177725"
+    ],
+    "overingeniør": [
+      "lex_266434"
     ],
     "mount": [
       "lex_149850",
@@ -1994096,13 +1994197,17 @@
     ],
     "tilskuer": [
       "lex_176756",
-      "lex_176779"
+      "lex_176779",
+      "lex_34422"
     ],
     "scene": [
       "lex_122771"
     ],
     "skueplads": [
       "lex_122771"
+    ],
+    "spectator": [
+      "lex_34422"
     ],
     "seer": [
       "lex_176652",
@@ -2036994,6 +2037099,9 @@
     ],
     "perler": [
       "lex_19450"
+    ],
+    "cloudy": [
+      "lex_19452"
     ],
     "flettede": [
       "lex_186363"
