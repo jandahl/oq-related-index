@@ -116905,18 +116905,6 @@
       "domain": null,
       "related": [
         {
-          "id": "lex_13789",
-          "score": 6.5,
-          "reasons": [
-            "same semantic class",
-            "same word class",
-            "shared gloss",
-            "reciprocal relatedness"
-          ],
-          "headword": "maskinisti",
-          "shard": "m"
-        },
-        {
           "id": "lex_152426",
           "score": 6.5,
           "reasons": [
@@ -116962,8 +116950,12 @@
       "id": "lex_266434",
       "headword": "ingeniøriuneq",
       "word_class": "t",
-      "gloss_en": [],
-      "gloss_da": [],
+      "gloss_en": [
+        "head engineer"
+      ],
+      "gloss_da": [
+        "overingeniør"
+      ],
       "semantic_classes": [
         "Hprof"
       ],
@@ -176068,18 +176060,6 @@
       "domain": null,
       "related": [
         {
-          "id": "lex_176779",
-          "score": 6.5,
-          "reasons": [
-            "same semantic class",
-            "same word class",
-            "shared gloss",
-            "reciprocal relatedness"
-          ],
-          "headword": "isiginnaartoq",
-          "shard": "i"
-        },
-        {
           "id": "lex_177835",
           "score": 6.5,
           "reasons": [
@@ -176171,16 +176151,32 @@
       "headword": "isiginnaarpoq",
       "word_class": "v",
       "gloss_en": [
-        "watch"
+        "watch",
+        "be a spectator"
       ],
       "gloss_da": [
-        "se"
+        "se",
+        "være tilskuer",
+        "se til"
       ],
       "semantic_classes": [
         "V.30.3.1"
       ],
       "domain": null,
-      "related": []
+      "related": [
+        {
+          "id": "lex_7263",
+          "score": 6.412537158749661,
+          "reasons": [
+            "same semantic class",
+            "same word class",
+            "shared gloss",
+            "reciprocal relatedness"
+          ],
+          "headword": "filmerpoq",
+          "shard": "f"
+        }
+      ]
     },
     {
       "id": "lex_176652",
@@ -176941,20 +176937,7 @@
         "H"
       ],
       "domain": null,
-      "related": [
-        {
-          "id": "lex_176756",
-          "score": 6.5,
-          "reasons": [
-            "same semantic class",
-            "same word class",
-            "shared gloss",
-            "reciprocal relatedness"
-          ],
-          "headword": "isiginnaariaq",
-          "shard": "i"
-        }
-      ]
+      "related": []
     },
     {
       "id": "lex_261115",
