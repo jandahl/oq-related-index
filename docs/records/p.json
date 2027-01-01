@@ -61861,6 +61861,41 @@
       "related": []
     },
     {
+      "id": "lex_266437",
+      "headword": "piiaaneq",
+      "word_class": "t",
+      "gloss_en": [
+        "mining"
+      ],
+      "gloss_da": [
+        "minedrift"
+      ],
+      "semantic_classes": [
+        "activity"
+      ],
+      "domain": {
+        "id": "dom_120",
+        "code": "10.0.0",
+        "english": "RÅSTOF RAW MATERIALS INDUSTRY",
+        "danish": "RÅSTOF RÅSTOFINDUSTRI",
+        "kalaallisut": "RÅSTOF AATSITASSALERINEQ IKUMMATISSALERINERLU"
+      },
+      "related": [
+        {
+          "id": "lex_32981",
+          "score": 6.915037499278844,
+          "reasons": [
+            "same semantic class",
+            "same word class",
+            "shared gloss",
+            "reciprocal relatedness"
+          ],
+          "headword": "aatsitassarsiorneq",
+          "shard": "a"
+        }
+      ]
+    },
+    {
       "id": "lex_161149",
       "headword": "piiaanissami puilasuliaq",
       "word_class": "t",
